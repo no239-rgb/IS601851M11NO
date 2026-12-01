@@ -70,7 +70,7 @@ jobs:
           severity: 'CRITICAL,HIGH'
   deploy:
     needs: security
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/revision'
     runs-on: ubuntu-latest
     environment: production
     steps:
